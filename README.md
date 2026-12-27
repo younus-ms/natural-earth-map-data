@@ -1,4 +1,7 @@
 # بيانات الخرائط الطبيعية — Natural Earth map data
+
+![لقطة من البرنامج / Screenshot](shots/overview-ar.png)
+
 ### تطبيق تحليل وفحص لبيانات خرائط Natural Earth — ملف HTML واحد يعمل بدون إنترنت
 
 ---
