@@ -2,6 +2,9 @@
 
 ![لقطة من البرنامج / Screenshot](shots/overview-ar.png)
 
+**أسئلة يجيبها:** أي دولة لها أكثر جيران بريين؟ وأين تتكدس المدن؟
+**Questions it answers:** Which country has the most land neighbours, and where do cities cluster?
+
 ### تطبيق تحليل وفحص لبيانات خرائط Natural Earth — ملف HTML واحد يعمل بدون إنترنت
 
 ---
