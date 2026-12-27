@@ -181,3 +181,19 @@ CODE-GUIDE.md                 the code, part by part
 - Opens in a recent Chrome, Edge or Firefox. No installation.
 - All numbers are written in English digits (1,234.5) in both languages so they transfer to Excel cleanly.
 - City and country names on the map are copied as the layer spells them; English place names are not translated because the layer carries no Arabic names for the points.
+
+## لينكس / Linux
+
+```bash
+bash run.sh
+# ثم افتح http://localhost:8000/app/Natural-Earth.html في المتصفح
+```
+
+نفس الخطوات من شِل: السكربت يبدأ سيرفر محلي على المنفذ 8000 (غيّره بـ `PORT=9000 bash run.sh`).
+
+```bash
+bash run.sh
+# then open http://localhost:8000/app/Natural-Earth.html in the browser
+```
+
+The same steps from a shell: the script starts a local server on port 8000 (change it with `PORT=9000 bash run.sh`).
