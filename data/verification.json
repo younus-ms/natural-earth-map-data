@@ -1,0 +1,519 @@
+{
+ "checked_at": "2026-12-26",
+ "method": "recomputed from raw shapefiles, then searched in the DOM Chrome rendered",
+ "matched": 85,
+ "total": 85,
+ "empty_cards": [],
+ "results": [
+  {
+   "analysis": 1,
+   "figure": "Egypt area 1:10m",
+   "expected": 1002869.9399,
+   "found_in_rendered_page": true
+  },
+  {
+   "analysis": 1,
+   "figure": "Egypt area 1:110m",
+   "expected": 999009.684,
+   "found_in_rendered_page": true
+  },
+  {
+   "analysis": 1,
+   "figure": "Egypt area 1:50m",
+   "expected": 1003583.9391,
+   "found_in_rendered_page": true
+  },
+  {
+   "analysis": 2,
+   "figure": "Egypt rank by area",
+   "expected": 31.0,
+   "found_in_rendered_page": true
+  },
+  {
+   "analysis": 3,
+   "figure": "Egypt share of Africa area %",
+   "expected": 3.3443,
+   "found_in_rendered_page": true
+  },
+  {
+   "analysis": 3,
+   "figure": "Egypt share of Africa population %",
+   "expected": 7.675,
+   "found_in_rendered_page": true
+  },
+  {
+   "analysis": 4,
+   "figure": "Egypt share of MENA area %",
+   "expected": 9.1392,
+   "found_in_rendered_page": true
+  },
+  {
+   "analysis": 5,
+   "figure": "north-south extent km",
+   "expected": 1074.3792,
+   "found_in_rendered_page": true
+  },
+  {
+   "analysis": 5,
+   "figure": "east-west extent km",
+   "expected": 1219.9237,
+   "found_in_rendered_page": true
+  },
+  {
+   "analysis": 6,
+   "figure": "perimeter 1:10m",
+   "expected": 6654.256,
+   "found_in_rendered_page": true
+  },
+  {
+   "analysis": 6,
+   "figure": "perimeter 1:110m",
+   "expected": 5032.2797,
+   "found_in_rendered_page": true
+  },
+  {
+   "analysis": 7,
+   "figure": "boundary points 1:10m",
+   "expected": 1934.0,
+   "found_in_rendered_page": true
+  },
+  {
+   "analysis": 7,
+   "figure": "boundary points 1:110m",
+   "expected": 44.0,
+   "found_in_rendered_page": true
+  },
+  {
+   "analysis": 8,
+   "figure": "neighbour count",
+   "expected": 5.0,
+   "found_in_rendered_page": true
+  },
+  {
+   "analysis": 10,
+   "figure": "Egypt area error 110m %",
+   "expected": -0.3849,
+   "found_in_rendered_page": true
+  },
+  {
+   "analysis": 11,
+   "figure": "median area error %",
+   "expected": 1.5945,
+   "found_in_rendered_page": true
+  },
+  {
+   "analysis": 12,
+   "figure": "Egypt population",
+   "expected": 100388073.0,
+   "found_in_rendered_page": true
+  },
+  {
+   "analysis": 12,
+   "figure": "Egypt population rank",
+   "expected": 14.0,
+   "found_in_rendered_page": true
+  },
+  {
+   "analysis": 14,
+   "figure": "Egypt density",
+   "expected": 100.1008,
+   "found_in_rendered_page": true
+  },
+  {
+   "analysis": 15,
+   "figure": "places in Egypt",
+   "expected": 42.0,
+   "found_in_rendered_page": true
+  },
+  {
+   "analysis": 16,
+   "figure": "Cairo population",
+   "expected": 11893000.0,
+   "found_in_rendered_page": true
+  },
+  {
+   "analysis": 16,
+   "figure": "Cairo share of population %",
+   "expected": 11.847,
+   "found_in_rendered_page": true
+  },
+  {
+   "analysis": 17,
+   "figure": "primacy Cairo/Alexandria",
+   "expected": 2.8555,
+   "found_in_rendered_page": true
+  },
+  {
+   "analysis": 20,
+   "figure": "share of population on a pre-2019 year %",
+   "expected": 0.0803,
+   "found_in_rendered_page": true
+  },
+  {
+   "analysis": 21,
+   "figure": "Egypt GDP rank",
+   "expected": 42.0,
+   "found_in_rendered_page": true
+  },
+  {
+   "analysis": 24,
+   "figure": "airports inside Egypt",
+   "expected": 8.0,
+   "found_in_rendered_page": true
+  },
+  {
+   "analysis": 26,
+   "figure": "ports inside Egypt",
+   "expected": 3.0,
+   "found_in_rendered_page": true
+  },
+  {
+   "analysis": 26,
+   "figure": "stray Alexandria distance km",
+   "expected": 6.399,
+   "found_in_rendered_page": true
+  },
+  {
+   "analysis": 27,
+   "figure": "roads inside Egypt km",
+   "expected": 16994.5423,
+   "found_in_rendered_page": true
+  },
+  {
+   "analysis": 28,
+   "figure": "Lake Nasser area",
+   "expected": 3574.6644,
+   "found_in_rendered_page": true
+  },
+  {
+   "analysis": 29,
+   "figure": "Nile length inside Egypt",
+   "expected": 1231.5835,
+   "found_in_rendered_page": true
+  },
+  {
+   "analysis": 30,
+   "figure": "urban polygons in Egypt",
+   "expected": 83.0,
+   "found_in_rendered_page": true
+  },
+  {
+   "analysis": 30,
+   "figure": "urban area km2",
+   "expected": 4099.4524,
+   "found_in_rendered_page": true
+  },
+  {
+   "analysis": 31,
+   "figure": "governorates",
+   "expected": 27.0,
+   "found_in_rendered_page": true
+  },
+  {
+   "analysis": 31,
+   "figure": "Luxor area",
+   "expected": 12.3183,
+   "found_in_rendered_page": true
+  },
+  {
+   "analysis": 32,
+   "figure": "governorate areas sum",
+   "expected": 1002889.6746,
+   "found_in_rendered_page": true
+  },
+  {
+   "analysis": 33,
+   "figure": "coastline Egypt km",
+   "expected": 2001.2607,
+   "found_in_rendered_page": true
+  },
+  {
+   "analysis": 34,
+   "figure": "features missing at 110m",
+   "expected": 81.0,
+   "found_in_rendered_page": true
+  },
+  {
+   "analysis": 35,
+   "figure": "points at 1:10m",
+   "expected": 548471.0,
+   "found_in_rendered_page": true
+  },
+  {
+   "analysis": 38,
+   "figure": "points after 5 km simplification",
+   "expected": 137.0,
+   "found_in_rendered_page": true
+  },
+  {
+   "analysis": 38,
+   "figure": "area after 5 km simplification",
+   "expected": 1002995.9164,
+   "found_in_rendered_page": true
+  },
+  {
+   "analysis": 45,
+   "figure": "African countries",
+   "expected": 55.0,
+   "found_in_rendered_page": true
+  },
+  {
+   "analysis": 45,
+   "figure": "Egypt rank in Africa by population",
+   "expected": 3.0,
+   "found_in_rendered_page": true
+  },
+  {
+   "analysis": 50,
+   "figure": "World Bank gap %",
+   "expected": 0.1418,
+   "found_in_rendered_page": true
+  },
+  {
+   "analysis": 52,
+   "figure": "world land total at 1:10m",
+   "expected": 146720463.6079,
+   "found_in_rendered_page": true
+  },
+  {
+   "analysis": 52,
+   "figure": "world land total at 1:110m",
+   "expected": 147255940.319,
+   "found_in_rendered_page": true
+  },
+  {
+   "analysis": 53,
+   "figure": "features under 100,000 km2",
+   "expected": 150.0,
+   "found_in_rendered_page": true
+  },
+  {
+   "analysis": 54,
+   "figure": "top ten share of land %",
+   "expected": 56.3787,
+   "found_in_rendered_page": true
+  },
+  {
+   "analysis": 55,
+   "figure": "mean feature area km2",
+   "expected": 579922.78,
+   "found_in_rendered_page": true
+  },
+  {
+   "analysis": 55,
+   "figure": "median feature area km2",
+   "expected": 57101.5418,
+   "found_in_rendered_page": true
+  },
+  {
+   "analysis": 56,
+   "figure": "Asia feature count",
+   "expected": 59.0,
+   "found_in_rendered_page": true
+  },
+  {
+   "analysis": 56,
+   "figure": "Africa area km2",
+   "expected": 29987019.2603,
+   "found_in_rendered_page": true
+  },
+  {
+   "analysis": 57,
+   "figure": "Asia / Africa area ratio",
+   "expected": 1.0405,
+   "found_in_rendered_page": true
+  },
+  {
+   "analysis": 59,
+   "figure": "sovereign country features",
+   "expected": 185.0,
+   "found_in_rendered_page": true
+  },
+  {
+   "analysis": 60,
+   "figure": "top ten share of output %",
+   "expected": 66.4809,
+   "found_in_rendered_page": true
+  },
+  {
+   "analysis": 61,
+   "figure": "features with no output",
+   "expected": 14.0,
+   "found_in_rendered_page": true
+  },
+  {
+   "analysis": 62,
+   "figure": "features with no place point",
+   "expected": 36.0,
+   "found_in_rendered_page": true
+  },
+  {
+   "analysis": 63,
+   "figure": "Egypt places per million",
+   "expected": 0.4184,
+   "found_in_rendered_page": true
+  },
+  {
+   "analysis": 64,
+   "figure": "world city coverage %",
+   "expected": 30.8964,
+   "found_in_rendered_page": true
+  },
+  {
+   "analysis": 65,
+   "figure": "Egypt largest-city share %",
+   "expected": 11.847,
+   "found_in_rendered_page": true
+  },
+  {
+   "analysis": 66,
+   "figure": "Cairo population",
+   "expected": 11893000.0,
+   "found_in_rendered_page": true
+  },
+  {
+   "analysis": 67,
+   "figure": "Egypt place points",
+   "expected": 42.0,
+   "found_in_rendered_page": true
+  },
+  {
+   "analysis": 69,
+   "figure": "features with a capital",
+   "expected": 196.0,
+   "found_in_rendered_page": true
+  },
+  {
+   "analysis": 73,
+   "figure": "Egypt airports per million",
+   "expected": 0.0797,
+   "found_in_rendered_page": true
+  },
+  {
+   "analysis": 76,
+   "figure": "blank road sovereignty share %",
+   "expected": 83.5018,
+   "found_in_rendered_page": true
+  },
+  {
+   "analysis": 77,
+   "figure": "Egypt road density per 1,000 km2",
+   "expected": 16.9459,
+   "found_in_rendered_page": true
+  },
+  {
+   "analysis": 78,
+   "figure": "Lake Nasser share of Egypt %",
+   "expected": 0.3564,
+   "found_in_rendered_page": true
+  },
+  {
+   "analysis": 80,
+   "figure": "Egypt coast per 1,000 km2",
+   "expected": 1.9955,
+   "found_in_rendered_page": true
+  },
+  {
+   "analysis": 82,
+   "figure": "median area error at 1:50m %",
+   "expected": 0.3152,
+   "found_in_rendered_page": true
+  },
+  {
+   "analysis": 83,
+   "figure": "features missing at 1:110m",
+   "expected": 81.0,
+   "found_in_rendered_page": true
+  },
+  {
+   "analysis": 84,
+   "figure": "Egypt points per 1,000 km2",
+   "expected": 1.9285,
+   "found_in_rendered_page": true
+  },
+  {
+   "analysis": 86,
+   "figure": "top five governorate share %",
+   "expected": 86.8946,
+   "found_in_rendered_page": true
+  },
+  {
+   "analysis": 87,
+   "figure": "urban polygons in Egypt",
+   "expected": 83.0,
+   "found_in_rendered_page": true
+  },
+  {
+   "analysis": 89,
+   "figure": "countries with provinces",
+   "expected": 251.0,
+   "found_in_rendered_page": true
+  },
+  {
+   "analysis": 90,
+   "figure": "features on 2019 population",
+   "expected": 232.0,
+   "found_in_rendered_page": true
+  },
+  {
+   "analysis": 91,
+   "figure": "biggest rank move between scales",
+   "expected": 10.0,
+   "found_in_rendered_page": true
+  },
+  {
+   "analysis": 92,
+   "figure": "Egypt share of land %",
+   "expected": 0.6835,
+   "found_in_rendered_page": true
+  },
+  {
+   "analysis": 93,
+   "figure": "Egypt rank in Africa by population",
+   "expected": 3.0,
+   "found_in_rendered_page": true
+  },
+  {
+   "analysis": 94,
+   "figure": "Africa median density",
+   "expected": 51.8264,
+   "found_in_rendered_page": true
+  },
+  {
+   "analysis": 95,
+   "figure": "Egypt output per km2",
+   "expected": 302224.6335,
+   "found_in_rendered_page": true
+  },
+  {
+   "analysis": 96,
+   "figure": "Egypt output per person",
+   "expected": 3019.2033,
+   "found_in_rendered_page": true
+  },
+  {
+   "analysis": 98,
+   "figure": "Egypt compactness index",
+   "expected": 0.2846,
+   "found_in_rendered_page": true
+  },
+  {
+   "analysis": 99,
+   "figure": "Egypt bounding-box fill %",
+   "expected": 76.5164,
+   "found_in_rendered_page": true
+  },
+  {
+   "analysis": 100,
+   "figure": "Egypt land border km",
+   "expected": 4652.9954,
+   "found_in_rendered_page": true
+  },
+  {
+   "analysis": 101,
+   "figure": "mean governorate area km2",
+   "expected": 37144.062,
+   "found_in_rendered_page": true
+  }
+ ]
+}
